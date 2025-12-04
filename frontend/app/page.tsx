@@ -27,7 +27,7 @@ export default function Home() {
     }
 
     try {
-      const response = await fetch("http://localhost:8000/api/generate-caption", {
+      const response = await fetch("https://se-alt-sense.onrender.com/api/generate-caption", {
         method: "POST",
         body: formData,
       });
